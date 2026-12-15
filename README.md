@@ -28,7 +28,6 @@ Desarrollo herramientas digitales para resolver problemas operativos reales.
 | **P&P Servicios Contables** | Sitio corporativo responsive, accesibilidad, SEO y automatización de consultas | Privado |
 | **Genesis Personal** | Panel personal con PWA e integración de investigación | Privado |
 | **[Proyecto Inventario Ciel](https://github.com/Axelesp11/PROYECTO-INVENTARIO-CIEL)** | Proyecto de inventario · repositorio inicial | Público |
-| **[Flores Amarillas](https://github.com/Axelesp11/flores-amarillas-alexandra)** | Experiencia web creativa de carácter personal | Público |
 
 ### Próxima OS · Engineering snapshot
 
