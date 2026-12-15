@@ -19,15 +19,61 @@ Desarrollo herramientas digitales para resolver problemas operativos reales.
 
 ## Project portfolio
 
-| Proyecto | Enfoque | Acceso |
-| :--- | :--- | :--- |
-| **Próxima OS** | PWA comercial, flujos multicliente, cotizaciones y automatización | Privado |
-| **LoveeShop** | Plataforma SaaS de comercio digital: portal de clientes, administración, soporte y garantías · Next.js, React, Supabase | Privado |
-| **[Fitness Motor](https://github.com/Axelesp11/fitness-motor)** | Planificación y progresión adaptativa de entrenamiento | Público |
-| **[Cronos Mind](https://github.com/Axelesp11/Cronos-Mind)** | Herramientas para producción musical y gestión creativa | Público |
-| **P&P Servicios Contables** | Sitio corporativo responsive, accesibilidad, SEO y automatización de consultas | Privado |
-| **Genesis Personal** | Panel personal con PWA e integración de investigación | Privado |
-| **[Proyecto Inventario Ciel](https://github.com/Axelesp11/PROYECTO-INVENTARIO-CIEL)** | Proyecto de inventario · repositorio inicial | Público |
+### Próxima OS · Commercial Operations
+
+Sistema de gestión comercial diseñado para reducir la fricción operativa durante la atención simultánea de clientes. Centraliza búsqueda por variante, cotizaciones, seguimiento de ventas y métricas de rendimiento.
+
+**Engineering:** arquitectura modular, persistencia local y sincronización, búsqueda optimizada, reglas de validación y pruebas automatizadas.
+
+`JavaScript` · `PWA` · `Supabase` · `Vercel` — Repositorio privado.
+
+### LoveeShop · SaaS & Digital Commerce
+
+Plataforma de comercio digital que integra la operación administrativa con un portal de clientes. Organiza ventas, renovaciones, soporte, garantías y seguimiento de incidencias.
+
+**Engineering:** componentes reutilizables, flujos administrativos, validación de acceso y separación de datos públicos y privados.
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` — Repositorio privado.
+
+### [Fitness Motor](https://github.com/Axelesp11/fitness-motor) · Adaptive Training Engine
+
+Motor de programación de entrenamiento que adapta la progresión al rendimiento registrado, la recuperación y la fatiga. Conserva las sesiones activas y permite consultar el historial de resultados.
+
+**Engineering:** autorregulación mediante reglas, estado persistente local-first y experiencia PWA.
+
+`React` · `Vite` · `Motion` · `Vitest` — Público.
+
+### [Cronos Mind](https://github.com/Axelesp11/Cronos-Mind) · Creative Workspace
+
+Proyecto de plataforma para organizar la investigación, las letras, los estilos musicales y los recursos creativos en un mismo espacio de trabajo.
+
+**Engineering:** arquitectura inicial de interfaz y esquema de datos; integración de funciones inteligentes en desarrollo.
+
+`Next.js` · `TypeScript` · `Supabase` · `pgvector` — Público, en desarrollo.
+
+### P&P Servicios Contables · Corporate Web
+
+Sitio corporativo orientado a presentar servicios profesionales y facilitar la captación de consultas mediante formularios guiados y comunicación por WhatsApp.
+
+**Engineering:** diseño responsive, accesibilidad, metadatos SEO, datos estructurados y validaciones automatizadas.
+
+`HTML` · `CSS` · `JavaScript` · `Node.js` · `Vercel` — Repositorio privado.
+
+### Genesis Personal · Financial Workspace
+
+Prototipo de planificación financiera personal que permite organizar el presupuesto y analizar escenarios de gasto de forma local.
+
+**Engineering:** persistencia cifrada mediante AES-GCM y derivación de clave PBKDF2; sin sincronización de datos financieros en esta etapa.
+
+`JavaScript` · `Web Crypto API` · `Vercel` — Repositorio privado.
+
+### [Proyecto Inventario Ciel](https://github.com/Axelesp11/PROYECTO-INVENTARIO-CIEL) · Inventory Management
+
+Proyecto inicial orientado a la gestión de inventarios. Repositorio reservado para el desarrollo futuro; todavía no contiene una implementación funcional.
+
+— Público, fase inicial.
+
+---
 
 ### Próxima OS · Engineering snapshot
 
