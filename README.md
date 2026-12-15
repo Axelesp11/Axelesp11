@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Axelesp11/Axelesp11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# AXEL ESPARZA
 
-Here are some ideas to get you started:
+**Software Development · Product Engineering · Automation**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Desarrollo herramientas digitales para resolver problemas operativos reales.
+
+[![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Supabase](https://img.shields.io/badge/Supabase-111827?style=flat-square&logo=supabase&logoColor=3FCF8E)](https://supabase.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=90CAF9)](https://www.postgresql.org/)
+[![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+
+</div>
+
+---
+
+## Selected projects
+
+| Proyecto | Enfoque | Acceso |
+| :--- | :--- | :--- |
+| **Próxima OS** | PWA comercial, flujos multicliente, cotizaciones y automatización | Privado |
+| **[Fitness Motor](https://github.com/Axelesp11/fitness-motor)** | Planificación y progresión adaptativa de entrenamiento | Público |
+| **[Cronos Mind](https://github.com/Axelesp11/Cronos-Mind)** | Herramientas para producción musical y gestión creativa | Público |
+
+### Próxima OS · Engineering snapshot
+
+```text
+Interface  →  Application logic  →  Data & persistence
+                  ↓
+          Automated validation
+```
+
+| Núcleo | Interfaz | Validación |
+| :---: | :---: | :---: |
+| **33** módulos | **24** módulos | **216/216** pruebas aprobadas |
+
+<sub>Instantánea técnica del 14/12/2026. Proyecto privado; no se publican datos operativos ni código interno.</sub>
+
+## Engineering focus
+
+- Arquitectura modular, aplicaciones mobile-first y PWA.
+- Automatización de procesos y rendimiento medible.
+- Persistencia, integridad de datos y pruebas automatizadas.
+- Desarrollo iterativo con control de versiones y revisión de cambios.
+
+Estudiante de Desarrollo de Software · México
+
+---
+
+<div align="center">
+
+**Build. Measure. Refine.**
+
+</div>
