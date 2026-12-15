@@ -22,6 +22,7 @@ Desarrollo herramientas digitales para resolver problemas operativos reales.
 | Proyecto | Enfoque | Acceso |
 | :--- | :--- | :--- |
 | **Próxima OS** | PWA comercial, flujos multicliente, cotizaciones y automatización | Privado |
+| **LoveeShop** | Plataforma SaaS de comercio digital: portal de clientes, administración, soporte y garantías · Next.js, React, Supabase | Privado |
 | **[Fitness Motor](https://github.com/Axelesp11/fitness-motor)** | Planificación y progresión adaptativa de entrenamiento | Público |
 | **[Cronos Mind](https://github.com/Axelesp11/Cronos-Mind)** | Herramientas para producción musical y gestión creativa | Público |
 
