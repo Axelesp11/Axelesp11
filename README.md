@@ -17,7 +17,7 @@ Desarrollo herramientas digitales para resolver problemas operativos reales.
 
 ---
 
-## Selected projects
+## Project portfolio
 
 | Proyecto | Enfoque | Acceso |
 | :--- | :--- | :--- |
@@ -25,6 +25,10 @@ Desarrollo herramientas digitales para resolver problemas operativos reales.
 | **LoveeShop** | Plataforma SaaS de comercio digital: portal de clientes, administración, soporte y garantías · Next.js, React, Supabase | Privado |
 | **[Fitness Motor](https://github.com/Axelesp11/fitness-motor)** | Planificación y progresión adaptativa de entrenamiento | Público |
 | **[Cronos Mind](https://github.com/Axelesp11/Cronos-Mind)** | Herramientas para producción musical y gestión creativa | Público |
+| **P&P Servicios Contables** | Sitio corporativo responsive, accesibilidad, SEO y automatización de consultas | Privado |
+| **Genesis Personal** | Panel personal con PWA e integración de investigación | Privado |
+| **[Proyecto Inventario Ciel](https://github.com/Axelesp11/PROYECTO-INVENTARIO-CIEL)** | Proyecto de inventario · repositorio inicial | Público |
+| **[Flores Amarillas](https://github.com/Axelesp11/flores-amarillas-alexandra)** | Experiencia web creativa de carácter personal | Público |
 
 ### Próxima OS · Engineering snapshot
 
